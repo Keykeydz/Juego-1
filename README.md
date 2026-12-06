@@ -110,10 +110,10 @@ Python 3.13.10
 Abrir una terminal y ejecutar:
 
 ```bash
-git clone URL_DE_TU_REPOSITORIO
+git clone https://github.com/Keykeydz/Juego-1.git
 ```
 
-Reemplazar `URL_DE_TU_REPOSITORIO` por la dirección de tu repositorio de GitHub.
+Reemplazar `https://github.com/Keykeydz/Juego-1.git` por la dirección de tu repositorio de GitHub.
 
 ### 2. Ingresar a la carpeta del proyecto
 
