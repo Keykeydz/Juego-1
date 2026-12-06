@@ -113,8 +113,6 @@ Abrir una terminal y ejecutar:
 git clone https://github.com/Keykeydz/Juego-1.git
 ```
 
-Reemplazar `https://github.com/Keykeydz/Juego-1.git` por la dirección de tu repositorio de GitHub.
-
 ### 2. Ingresar a la carpeta del proyecto
 
 ```bash
